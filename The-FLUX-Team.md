@@ -2,4 +2,4 @@
 
 **Front-end Developers:** [Andrew Kan](https://github.com/kandrewz), [Connie Chen](https://github.com/conniec218), [Nikil Selvam](https://github.com/nikilrselvam), [Ryan Lam](https://github.com/ryanlam53)
 
-**UI/UX Designers:** [Anh Mac](anhmvc.wix.com/macpov), [Kai Watanabe](https://kaiwatanabe.org/)
+**UI/UX Designers:** [Anh Mac](https://anhmvc.wix.com/macpov), [Kai Watanabe](https://kaiwatanabe.org/)
