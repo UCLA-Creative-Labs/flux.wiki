@@ -1,7 +1,7 @@
 ## The Team
 **Project Co-Leads:** 
-* [Alexander Chen](https://github.com/alexanderqchen) (Tech)
-* [Callista Wu](https://github.com/callistawu) (Design)
+* [Alexander Chen](https://github.com/alexanderqchen)
+* [Callista Wu](https://github.com/callistawu)
 
 **Front-end Developers:** 
 * [Andrew Kan](https://github.com/kandrewz)
